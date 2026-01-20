@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+
+</head>
+
+<link rel="stylesheet" href="index.css">
+
+<body>
+  <div class="nav">
+    <img src="./assets/images/logo.svg" class="left-pic">
+    <button class="right-pic"><img src="./assets/images/icon-sun.svg "></button>
+  </div>
+
+
+<!-- 筛选栏容器：语义化命名，明确是“筛选控制区” -->
+<div class="filter-controls">
+  <!-- 标题：单独类名，方便样式控制 -->
+  <h2 class="filter-title">Extensions List</h2>
+  <!-- 筛选按钮组：包裹所有筛选按钮，结构更清晰 -->
+  <div class="filter-button-group">
+    <button class="filter-btn">All</button>
+    <button class="filter-btn">Active</button>
+    <button class="filter-btn">Inactive</button>
+  </div>
+</div>
+
+
+
+  <div class="extensions-list">
+
+    <!-- 单个扩展卡片 -->
+    <div class="extension-card active"> <!-- active 表示活跃状态 -->
+      <div class="extension-header">
+        <img src="./assets/images/logo-devlens.svg" alt="DevLens" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">DevLens</h3>
+          <p class="extension-desc">Quickly inspect page layouts and visualize element boundaries.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+
+    </div>
+    <div class="extension-card ">
+      <div class="extension-header">
+        <img src="./assets/images/logo-style-spy.svg" alt="StyleSpy" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">StyleSpy</h3>
+          <p class="extension-desc">Quickly inspect page layouts and visualize element boundaries.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-speed-boost.svg" alt="SpeedBoost" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">SpeedBoost</h3>
+          <p class="extension-desc">Optimizes browser resource usage to accelerate page loading.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card ">
+      <div class="extension-header">
+        <img src="./assets/images/logo-json-wizard.svg" alt="JSONWizard" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">JSONWizard</h3>
+          <p class="extension-desc">Formats, validates, and prettifies JSON responses in-browser.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-tab-master-pro.svg" alt="TabMaster Pro" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">TabMaster Pro</h3>
+          <p class="extension-desc">Organizes browser tabs into groups and sessions.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-viewport-buddy.svg" alt="ViewportBuddy" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">ViewportBuddy</h3>
+          <p class="extension-desc">Simulates various screen resolutions directly within the browser.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-markup-notes.svg" alt="Markup Notes" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">Markup Notes</h3>
+          <p class="extension-desc">Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-grid-guides.svg" alt="GridGuides" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">GridGuides</h3>
+          <p class="extension-desc">Overlay customizable grids and alignment guides on any webpage.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-palette-picker.svg" alt="Palette Picker" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">Palette Picker</h3>
+          <p class="extension-desc">Instantly extracts color palettes from any webpage.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-link-checker.svg" alt="LinkChecker" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">LinkChecker</h3>
+          <p class="extension-desc">Scans and highlights broken links on any page.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-dom-snapshot.svg" alt="DOM Snapshot" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">DOM Snapshot</h3>
+          <p class="extension-desc">Capture and export DOM structures quickly.</p>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+    <div class="extension-card active">
+      <div class="extension-header">
+        <img src="./assets/images/logo-console-plus.svg" alt="ConsolePlus" class="extension-logo">
+        <div class="extension-info">
+          <h3 class="extension-name">ConsolePlus</h3>
+          <p class="extension-desc">Enhanced developer console with advanced filtering and logging.</p>
+        </div>
+      </div>
+      <!-- 按钮区域 -->
+      <div class="card-actions">
+        <button class="delete-btn">Remove</button>
+        <input type="checkbox" class="toggle-input" checked>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+<script src="index.js"></script>
+
+</html>

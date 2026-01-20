@@ -1,0 +1,229 @@
+:root {
+    /* ========== 深浅色模式映射（浅色默认） ========== */
+    --page-bg: hsl(200, 60%, 99%);
+    /* 页面背景-浅色 */
+    --page-gradient: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+    /* 页面渐变-浅色 */
+    --card-bg: hsl(200, 60%, 99%);
+    /* 卡片背景-浅色 */
+    --card-border: hsl(0, 0%, 78%);
+    /* 卡片边框-浅色 */
+    --text-primary: hsl(227, 75%, 14%);
+    /* 主文字-浅色 */
+    --text-secondary: hsl(226, 11%, 37%);
+    /* 次要文字-浅色 */
+    --toggle-active: hsl(3, 71%, 56%);
+    /* 开关激活色-浅色 */
+    --btn-text: hsl(200, 60%, 99%);
+    /* 按钮文字-浅色 */
+    --btn-bg: hsl(3, 71%, 56%);
+    /* 按钮背景-浅色 */
+}
+
+
+body.dark-mode {
+    --page-bg: hsl(227, 75%, 14%);
+    /* 页面背景-深色 */
+    --page-gradient: linear-gradient(180deg, #040918 0%, #091540 100%);
+    /* 页面渐变-深色 */
+    --card-bg: hsl(226, 25%, 17%);
+    /* 卡片背景-深色 */
+    --card-border: hsl(225, 23%, 24%);
+    /* 卡片边框-深色 */
+    --text-primary: hsl(200, 60%, 99%);
+    /* 主文字-深色 */
+    --text-secondary: hsl(0, 0%, 78%);
+    /* 次要文字-深色 */
+    --toggle-active: hsl(3, 86%, 64%);
+    /* 开关激活色-深色（微调更醒目） */
+    --btn-text: hsl(200, 60%, 99%);
+    /* 按钮文字-深色 */
+    --btn-bg: hsl(3, 77%, 44%);
+    color:#EBF2FC
+    /* 按钮背景-深色 */
+}
+/* 修复渐变全屏生效 */
+html {
+  height: 100%;
+}
+* {
+  box-sizing: border-box; /* 所有元素包含padding/border */
+  margin: 0;
+  padding: 0;
+}
+body {
+    padding: 0;
+    margin: 0;
+    background: var(--page-gradient);
+    box-sizing: border-box;
+    font-family: 'Noto Sans', sans-serif;
+ background-attachment: fixed; /* 滚动时渐变固定 */
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    /* 左右对齐 */
+    align-items: center;
+    /* 垂直居中 */
+    border: 1px solid var(--card-border);
+    background-color: var(--card-bg); /* 卡片背景色 */
+    padding: 10px 20px;
+    /* 内边距 */
+    border-radius: 10px;
+    margin: 10px 80px;
+ 
+}
+.nav button.right-pic {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.filter-controls {
+    display: flex;
+    justify-content: space-between;
+   
+  
+    align-items: center;
+    height: 25px;
+    margin: 0 80px;
+    padding: 10px 20px;
+
+
+}
+
+.extensions-list {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    /* 添加卡片之间的间隔 */
+    margin: 0 auto;
+    padding: 10px 40px;
+    /* 添加这个！关键：两侧内边距 */
+    /* 新增：宽屏最大宽度1440px，居中显示 */
+    max-width: 1200px;
+}
+
+.extension-card {
+
+    height: 145px;
+    width: calc((100% - 40px) / 3);
+    /* flex: 1 1 calc((100% - 40px)/3); */
+    border-radius: 8px;
+    border: 1px solid var(--card-border);
+    min-width: 240px;
+    /* 新增：移动端最小宽度，小于这个值就换行 */
+    padding: 20px;
+    box-sizing: border-box;
+    /* 包含padding和border在宽度内 */
+    flex-direction: column;
+    justify-content: center;
+    /* 替换原来的justify-content: center; */
+    align-items: center;
+    /* 替换原来的align-items: center; */
+    display: flex;
+    max-width: 100%;
+    /* 强制不超出父容器 */
+}
+
+
+.extension-header {
+
+    width: 100%;
+    gap: 10px;
+    /* 图标和文字的间距 */
+    justify-content: flex-start;
+    display: flex;
+    align-items: center;
+    /* 图标和文字垂直居中 */
+    margin-bottom: 10px;
+    /* 图标和文字与下方内容的间距 */
+}
+
+/* 图标容器：固定尺寸+背景色（匹配截图的彩色图标） */
+.extension-logo {
+    width:60px
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    /* 关键：子元素两端对齐 */
+    align-items: center;
+    width: 100%;
+    /* 必须加：让容器占满卡片宽度，否则space-between无效 */
+    padding-bottom: 10px;
+}
+
+/* 文字区域：标题+描述 */
+.extension-info {}
+
+.delete-btn {
+
+    color: black;
+    border: 1px solid #676565 ;
+    padding: 5px;
+    border-radius: 10px;
+}
+.delete-btn:hover,
+.filter-btn:hover {
+color: white;
+   background-color: #ef4444;
+   cursor: pointer;
+}
+
+/* 1. 隐藏原生Checkbox的方框 */
+.toggle-input {
+    appearance: none;
+    /* 清除系统默认样式 */
+    -webkit-appearance: none;
+    width: 40px;
+    /* 开关宽度 */
+    height: 20px;
+    /* 开关高度 */
+    border-radius: 10px;
+    /* 圆角变胶囊形状 */
+    background-color: #ccc;
+    /* 默认非活跃（灰色） */
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* 2. 用伪元素做“滑块”（白色小圆点） */
+.toggle-input::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    /* 圆形滑块 */
+    background-color: white;
+    top: 2px;
+    left: 2px;
+    /* 默认在左边 */
+    transition: transform 0.2s;
+    /* 滑块滑动动画 */
+}
+
+/* 3. 选中状态（Active）：背景变红，滑块滑到右边 */
+.toggle-input:checked {
+    background-color: #ef4444;
+    /* 红底色（对应你截图的红色） */
+}
+
+.toggle-input:checked::after {
+    transform: translateX(20px);
+    /* 滑块右移 */
+}
